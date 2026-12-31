@@ -247,7 +247,11 @@ in
             fixture = $fixture;
 
             metadata = export.exportMetadata fixture;
-            preview = export.exportPreview {root = fixture;};
+            preview = export.exportPreview {
+              root = fixture;
+              hostName = "omen";
+              userName = "lucy";
+            };
 
             hostValidation = validation.validateHost {
               inherit lib;
