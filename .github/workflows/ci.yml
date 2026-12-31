@@ -21,4 +21,4 @@ jobs:
         run: nix flake check
 
       - name: formatter package builds
-        run: nix build .#formatter
+        run: nix build .#formatter.x86_64-linux
